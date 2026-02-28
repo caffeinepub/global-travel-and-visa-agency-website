@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, theme provider, and route definitions for all pages (home, countries, service inquiry, contact, booking).",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component that provides consistent header and footer across all pages with main content area using Outlet.",
+  "frontend/src/components/Header.tsx": "Responsive navigation header with logo, desktop menu, and mobile sheet menu for all main sections of the site.",
+  "frontend/src/components/Footer.tsx": "Professional footer with company info, quick links, contact details, social media icons, and attribution.",
+  "frontend/src/pages/HomePage.tsx": "Homepage with hero section, features grid, services overview with images, and call-to-action sections showcasing the travel agency.",
+  "frontend/src/pages/CountriesServicesPage.tsx": "Displays all countries and their available services from backend in a responsive card grid with inquiry buttons.",
+  "frontend/src/pages/ServiceInquiryPage.tsx": "Service inquiry form page with comprehensive form fields for visa/travel service requests and submission to backend.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with message form and company information display (address, phone, email, hours) retrieved from backend.",
+  "frontend/src/pages/BookingPage.tsx": "Travel booking request form with fields for destination, dates, travelers, and notes, submitting to backend.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including countries/services retrieval, form submissions (inquiries, contacts, bookings), and company info.",
+  "frontend/src/index.css": "Custom OKLCH color system with travel-themed palette (blues for sky/ocean, warm accents) for both light and dark modes."
+}
